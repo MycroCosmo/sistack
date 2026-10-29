@@ -11,3 +11,5 @@
 5. coverage-plan은 source hash, 파일:라인, 분기 조건·입력, 컬럼, 경계 쌍, 연결된 테스트 ID와 생성 Java 해시를 담는다. `run-tests` 설정에 `coverage_plan` 경로를 지정하면 실제 테스트 파일을 대조하고 coverage-results와 계획 충족률을 보고서에 기록한다.
 
 현재 support template은 기존 classpath `mapper/*.xml`, 테스트 `db/schema.sql`·`db/data.sql`, 로컬 H2 Oracle mode에 맞는다. 다른 자원 경로·다중 인자/오버로드·복잡 OGNL/SQL·외부 DB 설정은 자동 성공으로 처리하지 않는다. source에서 도출한 의무 자체를 찾지 못하는 문법도 있으므로 전체 프로그램의 완전성이나 범용 Java/MyBatis 분석기를 주장하지 않는다.
+
+`foreach`는 자동 실행 테스트 대신 빈 목록·단일·복수 입력을 수동 검증할 미해결 계획으로 남긴다. include 안의 반복도 원본 파일:라인을 유지하며 계획 분모에 포함한다. wildcard import는 프로젝트에서 실제 선언을 찾은 단일 후보만 해석한다. 동명 후보는 확정하지 않으며, 중첩 타입의 이름 해석이 내부 클래스 전체의 테스트 생성 지원을 뜻하지 않는다.
