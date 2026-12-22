@@ -8,7 +8,7 @@
 
 | 스킬 | 적용 시점·실행 | 결과와 근거 |
 |---|---|---|
-| si-trace | 구현 전 theHands `OrgController#selectOrgList` prepare → 소스 대조 → finish | PARTIAL. 5개 연결을 검토했다. 자동 수집이 놓친 중첩 Service 호출을 원문으로 보완했다. 실제 프로필·권한 실행은 미확인. |
+| si-trace | 구현 전 비공개 참고 프로젝트의 목록 조회 Controller prepare → 소스 대조 → finish | PARTIAL. 5개 연결을 검토했다. 자동 수집이 놓친 중첩 Service 호출을 원문으로 보완했다. 실제 프로필·권한 실행은 미확인. |
 | si-unit-test | 환경 탐지 → 자동 계획·생성 → 업무 테스트 보충 → 공식 실행기 | 환경 PASS. 자동 계획 29건, 자동 생성 0건. 보충한 서비스 11건 + H2 연동 8건은 총 19/19 PASS. |
 | si-debug | 실제 자동 생성 실패를 prepare → diagnosis → finish로 분석 | PARTIAL. wildcard import의 DTO 패키지와 계획 input_type 불일치를 소스 위치로 확인했다. 생성기 내부 원인은 UNRESOLVED이며 수정 적용 없음. 앱 결함을 일부러 만들지 않았다. |
 | si-docs | 소스·DDL 추출 → 사용자 양식·매핑 승인 → fill-template·재읽기 | 두 문서 PARTIAL. 프로그램 23행, 테이블 컬럼 22행 작성. 원본 불변·양식 보존·값 재읽기 검증은 모두 true. 미확인 값은 공란. |
@@ -17,9 +17,7 @@
 
 ## 실행 근거 위치
 
-참고 분석은 참고 프로젝트 내부에 기록된다.
-
-`C:/Users/Ian/OneDrive/Desktop/theHands/cms_was_egov_4.2/.sistack/runs/facility-reference-20261029/report.md`
+참고 분석은 비공개 참고 프로젝트 내부의 `.sistack/runs/facility-reference-20261029/report.md`에 기록된다. 프로젝트 이름과 로컬 경로는 공개 문서에서 제외했다.
 
 새 앱 내부 근거:
 

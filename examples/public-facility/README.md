@@ -1,6 +1,6 @@
 # 온마을 시설관리
 
-가상 공공기관의 시설 사용 신청·승인·관리 실습 프로젝트다. 기존 구현을 삭제한 뒤 theHands의 업무 계층을 `si-trace`로 분석하고, 새 코드를 작성하면서 `si-unit-test`, `si-debug`, `si-docs`를 실제 실행했다. 실행 결과와 자동화 한계는 [스킬 실행 기록](docs/skill-execution-report.md)에 구분했다.
+가상 공공기관의 시설 사용 신청·승인·관리 실습 프로젝트다. 기존 구현을 삭제한 뒤 비공개 참고 프로젝트의 업무 계층을 `si-trace`로 분석하고, 새 코드를 작성하면서 `si-unit-test`, `si-debug`, `si-docs`를 실제 실행했다. 실행 결과와 자동화 한계는 [스킬 실행 기록](docs/skill-execution-report.md)에 구분했다.
 
 ## 실행
 
